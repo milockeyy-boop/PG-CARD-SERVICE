@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#a71920">
+<title>Bukan Partisipan PG CARD | Pakuwon Mall Solo Baru</title>
+<style>
+:root{--red:#b51f2a;--navy:#123451;--ink:#18212b;--muted:#657383;--paper:#f3f6fa;--line:#e2e8ef}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+header{background:linear-gradient(115deg,#a71920,#c52c35 55%,#123451);color:#fff;padding:25px 18px 36px}
+.container{max-width:1080px;margin:auto}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font:30px Georgia,serif;line-height:1}.brand small{display:block;text-align:center;font:10px Arial;letter-spacing:3px}
+.mall{text-align:right;font: bold 16px/1.2 Georgia,serif;letter-spacing:.5px}
+.hero{text-align:center;padding:34px 0 4px}
+.eyebrow{font-size:12px;letter-spacing:2px;font-weight:bold;opacity:.85}
+h1{font-size:clamp(27px,5vw,43px);line-height:1.1;margin:9px 0}
+.hero p{margin:10px auto 0;max-width:620px;color:#f8e9e9}
+main{max-width:1080px;margin:-15px auto 0;padding:0 18px 42px;position:relative}
+.panel{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 35px #19324a12;padding:18px}
+.controls{display:grid;grid-template-columns:1fr 220px;gap:12px}
+input,select{width:100%;border:1px solid #d4dde6;border-radius:11px;padding:13px 14px;font-size:15px;background:#fff;color:var(--ink);outline:none}
+input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 3px #b51f2a18}
+.count{font-size:13px;color:var(--muted);margin:13px 2px 0}
+.floor-tabs{display:flex;gap:8px;overflow:auto;padding:16px 0 5px}
+.tab{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:9px 15px;font-weight:bold;white-space:nowrap;cursor:pointer}
+.tab.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:27px 2px 13px}
+.section-title h2{font-size:19px;margin:0}.section-title span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.floor-card{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.floor-head{background:var(--navy);color:#fff;padding:12px 15px;display:flex;align-items:center;justify-content:space-between}
+.floor-card:nth-child(odd) .floor-head{background:var(--red)}
+.floor-code{font-size:22px;font-weight:800;letter-spacing:.5px}.floor-name{font-size:11px;text-transform:uppercase;letter-spacing:.7px;opacity:.9;text-align:right}
+ul{list-style:none;margin:0;padding:12px 15px 15px}
+li{padding:7px 0;border-bottom:1px solid #edf1f5;font-size:14px;display:flex;gap:9px}
+li:last-child{border-bottom:0}
+.num{color:#9aa6b2;font-size:12px;min-width:18px}
+.empty{display:none;text-align:center;padding:28px;color:var(--muted)}
+.extra{margin-top:27px;background:#fff;border:1px solid #f0c5c8;border-radius:16px;padding:18px}
+.extra h2{margin:0 0 5px;font-size:18px;color:var(--red)}
+.extra p{margin:0 0 13px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:#fff2f2;border:1px solid #f1d1d3;color:#8d1b23;border-radius:9px;padding:8px 11px;font-size:12px;font-weight:bold}
+.back{display:inline-block;margin-top:24px;color:var(--navy);font-weight:bold;text-decoration:none}
+footer{text-align:center;color:#7a8794;font-size:12px;padding:0 18px 28px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{grid-template-columns:1fr}.mall{font-size:13px}}
+@media(max-width:480px){header{padding:20px 16px 30px}.brand{font-size:25px}.grid{grid-template-columns:1fr}main{padding-left:13px;padding-right:13px}.panel{padding:13px}.floor-tabs{margin-right:-4px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container">
+  <div class="topline"><div class="brand">PG<small>CARD</small></div><div class="mall">PAKUWON MALL<br>SOLO BARU</div></div>
+  <div class="hero"><div class="eyebrow">INFORMASI TENANT</div><h1>BUKAN PARTISIPAN<br>PG CARD</h1><p>Daftar tenant yang tidak berpartisipasi dalam program PG CARD. Gunakan pencarian atau pilih lantai untuk menemukan tenant.</p></div>
+ </div>
+</header>
+<main>
+ <section class="panel">
+  <div class="controls">
+   <input id="search" type="search" placeholder="Cari nama tenant..." aria-label="Cari nama tenant">
+   <select id="floor" aria-label="Filter lantai">
+    <option value="all">Semua lantai</option><option value="B1">B1 — Basement 1</option><option value="LG">LG — Lower Ground</option><option value="GF">GF — Ground Floor</option><option value="UG">UG — Upper Ground</option><option value="L1">L1 — First Floor</option><option value="L2">L2 — Second Floor</option>
+   </select>
+  </div>
+  <div class="count" id="count" aria-live="polite"></div>
+  <div class="floor-tabs" id="tabs">
+   <button class="tab active" data-floor="all">Semua</button><button class="tab" data-floor="B1">B1</button><button class="tab" data-floor="LG">LG</button><button class="tab" data-floor="GF">GF</button><button class="tab" data-floor="UG">UG</button><button class="tab" data-floor="L1">L1</button><button class="tab" data-floor="L2">L2</button>
+  </div>
+ </section>
+ <div class="section-title"><h2>Daftar Tenant</h2><span>Pakuwon Mall Solo Baru</span></div>
+ <section class="grid" id="tenantGrid">
+  <article class="floor-card" data-code="B1"><div class="floor-head"><span class="floor-code">B1</span><span class="floor-name">Basement 1</span></div><ul><li><span class="num">01</span>FUNWORLD</li><li><span class="num">02</span>HYPERMART</li><li><span class="num">03</span>KURSI PIJAT</li><li><span class="num">04</span>PHOTOMATICS</li><li><span class="num">05</span>DIORAMA</li><li><span class="num">06</span>PHOTOPLACE</li></ul></article>
+  <article class="floor-card" data-code="LG"><div class="floor-head"><span class="floor-code">LG</span><span class="floor-name">Lower Ground</span></div><ul><li><span class="num">01</span>ALMAHYRA SOCKS</li><li><span class="num">02</span>RHEIN SCRAVES</li><li><span class="num">03</span>SPEX SYMBOL</li><li><span class="num">04</span>ALLESA ACC</li><li><span class="num">05</span>GARDA OTO</li></ul></article>
+  <article class="floor-card" data-code="GF"><div class="floor-head"><span class="floor-code">GF</span><span class="floor-name">Ground Floor</span></div><ul><li><span class="num">01</span>AZKO</li><li><span class="num">02</span>OPTIK MELAWAI</li><li><span class="num">03</span>TENANT EVENT ATRIUM</li></ul></article>
+  <article class="floor-card" data-code="UG"><div class="floor-head"><span class="floor-code">UG</span><span class="floor-name">Upper Ground</span></div><ul><li><span class="num">01</span>INFORMA</li><li><span class="num">02</span>MATAHARI</li><li><span class="num">03</span>PANLANDWOO</li><li><span class="num">04</span>ZOONIOR</li><li><span class="num">05</span>VIP WATCH</li><li><span class="num">06</span>HMNS</li><li><span class="num">07</span>CRUISITA</li><li><span class="num">08</span>DR LASER</li><li><span class="num">09</span>LOCK N LOCK</li><li><span class="num">10</span>KURSI PIJAT</li><li><span class="num">11</span>SELFIE TIME</li><li><span class="num">12</span>DREAMLAND</li></ul></article>
+  <article class="floor-card" data-code="L1"><div class="floor-head"><span class="floor-code">L1</span><span class="floor-name">First Floor</span></div><ul><li><span class="num">01</span>INFORMA</li><li><span class="num">02</span>MATAHARI</li><li><span class="num">03</span>PANAMA</li><li><span class="num">04</span>OEMAH HERBORIST</li><li><span class="num">05</span>PLAYWORK</li><li><span class="num">06</span>LOLYPOLY</li><li><span class="num">07</span>JETE</li><li><span class="num">08</span>WELLCOME</li><li><span class="num">09</span>POKEMON MEZASTAR</li><li><span class="num">10</span>HUAWEI</li><li><span class="num">11</span>ANKER</li></ul></article>
+  <article class="floor-card" data-code="L2"><div class="floor-head"><span class="floor-code">L2</span><span class="floor-name">Second Floor</span></div><ul><li><span class="num">01</span>PLATINUM CINEPLAX</li><li><span class="num">02</span>ITALIAN DELIGHT</li><li><span class="num">03</span>PLAYTOPIA</li><li><span class="num">04</span>LEVEL UP</li></ul></article>
+ </section>
+ <div class="empty" id="empty">Tenant tidak ditemukan. Coba kata kunci atau lantai lainnya.</div>
+ <section class="extra">
+  <h2>Kategori Tambahan</h2><p>Jenis transaksi/kategori berikut juga tercantum pada dokumen informasi Bukan Partisipan PG CARD.</p>
+  <div class="tags"><span class="tag">OPEN COUNTER F&amp;B B1</span><span class="tag">TENANT EVENT</span><span class="tag">NOTA MANUAL</span><span class="tag">PEMBELANJAAN ONLINE</span><span class="tag">PEMBELIAN VOUCHER</span><span class="tag">TOP UP</span></div>
+ </section>
+ <a class="back" href="./index.html">← Kembali ke halaman utama</a>
+</main>
+<footer>PG CARD · Pakuwon Mall Solo Baru<br>We Value Your Loyalty</footer>
+<script>
+const search=document.getElementById('search'),floor=document.getElementById('floor'),cards=[...document.querySelectorAll('.floor-card')],tabs=[...document.querySelectorAll('.tab')];
+function applyFilter(){
+ const q=search.value.trim().toLowerCase(),f=floor.value;let visible=0,total=0;
+ cards.forEach(card=>{
+  const floorMatch=f==='all'||card.dataset.code===f;let matches=0;
+  card.querySelectorAll('li').forEach(li=>{const ok=li.textContent.toLowerCase().includes(q);li.style.display=ok?'flex':'none';if(ok)matches++});
+  const show=floorMatch&&matches>0;card.style.display=show?'':'none';if(show){visible++;total+=matches}
+ });
+ document.getElementById('empty').style.display=visible?'none':'block';
+ document.getElementById('count').textContent=`Menampilkan ${total} tenant pada ${visible} lantai.`;
+ tabs.forEach(t=>t.classList.toggle('active',t.dataset.floor===f));
+}
+search.addEventListener('input',applyFilter);floor.addEventListener('change',applyFilter);
+tabs.forEach(t=>t.addEventListener('click',()=>{floor.value=t.dataset.floor;applyFilter()}));
+applyFilter();
+</script>
+</body>
+</html>
